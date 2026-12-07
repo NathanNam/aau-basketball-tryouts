@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "season": "2026–27",
   "programs": [
     {
@@ -34,7 +34,7 @@
         "https://www.sfbasportsperformance.com/sfbaaaubasketballsanfrancisco",
         "https://forms.gle/qYp71CqPhugA89337"
       ],
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "id": "wildcats",
@@ -69,7 +69,7 @@
         "https://bayareawildcats.org/",
         "https://bayareawildcats.org/wp-content/uploads/2026/10/Bay-Area-Wildcats-Spring-2027-Tryouts-576x1024.jpg"
       ],
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "id": "topflight",
@@ -94,7 +94,7 @@
         "cost": "$30 per player",
         "register": "https://topflightelite.leagueapps.com/events/5174393-registration-spring-2027-aau-basketball-tryouts-boys--girls"
       },
-      "note": "Exact dates, times and gym to be announced. Spring season runs about March–July; the club estimates $1,600–$2,800 per player.",
+      "note": "Exact high school dates, times and gym to be announced (the 3rd–8th grade tryouts are now set for Jan 9, 10 and 17). Spring season runs about March–July; the club estimates $1,600–$2,800 per player.",
       "lastSeason": "",
       "website": "https://www.topflightelite.com/",
       "contact": {},
@@ -104,7 +104,7 @@
         "https://www.topflightelite.com/annual-calendar",
         "https://topflightelite.leagueapps.com/events/5174393-registration-spring-2027-aau-basketball-tryouts-boys--girls"
       ],
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "id": "arsenal",
@@ -132,7 +132,7 @@
         "https://teamarsenalaau.com/tryouts",
         "https://teamarsenalaau.com/highschoolschedules/"
       ],
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "id": "baycity",
@@ -164,7 +164,7 @@
         "https://www.baycitybasketball.com/team-program/bay-city-warriors/",
         "https://www.baycitybasketball.com/team-program/girls-high-school/"
       ],
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "id": "lakeshow",
@@ -183,7 +183,7 @@
       "about": "Oakland and Danville club with a high school boys program (girls high school teams are listed as coming soon).",
       "status": "tba",
       "tryout": null,
-      "note": "Oakland boys spring 2027 tryouts are posted for 3rd–8th grade only (Jan 12 and 14, Open Gym Premier); nothing yet for high school.",
+      "note": "Spring 2027 tryouts are posted for younger players only: Oakland boys 3rd–8th grade (Jan 12 and 14) and Oakland girls 4th–8th grade (Jan 25 and 27), both at Open Gym Premier, and Danville boys 3rd–8th grade (Jan 11 and 13, Alamo). Nothing yet for high school.",
       "lastSeason": "The club held Oakland high school boys tryouts for spring 2026.",
       "website": "https://www.lakeshowhoops.com/",
       "contact": {
@@ -195,9 +195,11 @@
         "https://www.lakeshowhoops.com/faqs",
         "https://www.lakeshowhoops.com/2026-spring-tryouts",
         "https://www.lakeshowhoops.com/girls",
-        "https://themvp.ai/register/lakeshow-3ssb/oakland-boys-winter-spring-2027-tryouts"
+        "https://themvp.ai/register/lakeshow-3ssb/oakland-boys-winter-spring-2027-tryouts",
+        "https://themvp.ai/register/lakeshow-3ssb/danville-spring-2027-tryouts",
+        "https://themvp.ai/register/lakeshow-3ssb/oakland-girls-spring-2027-tryouts"
       ],
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "id": "norcalrush",
@@ -225,7 +227,7 @@
         "https://www.norcalrushbasketball.com/",
         "https://www.norcalrushbasketball.com/tryouts"
       ],
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "id": "soldiers",
@@ -252,7 +254,7 @@
         "https://www.soldierbasketball.com/",
         "https://www.soldierbasketball.com/contact"
       ],
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "id": "sfchampions",
@@ -281,7 +283,7 @@
         "https://www.sfchampions.org/spring-summer-2026-tryouts",
         "https://www.sfchampions.org/fall-2026-tryouts"
       ],
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "id": "peninsulagold",
@@ -312,7 +314,7 @@
         "https://www.team12sports.com/",
         "https://www.team12sports.com/gold-basketball"
       ],
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "id": "evolution",
@@ -335,7 +337,7 @@
       "sources": [
         "https://evolutionbasketballclub.com/"
       ],
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "id": "proven",
@@ -362,7 +364,7 @@
         "https://www.justhoopinc.com/teams/",
         "https://www.justhoopinc.com/teams/proven/"
       ],
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "id": "hoopelite",
@@ -394,7 +396,7 @@
         "https://www.hoopelitebasketball.com/aau",
         "https://www.hoopelitebasketball.com/spring-season"
       ],
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "id": "snipers",
@@ -402,7 +404,8 @@
       "area": "South Bay",
       "city": "Los Gatos",
       "genders": [
-        "Boys"
+        "Boys",
+        "Girls"
       ],
       "ages": [
         "15U",
@@ -411,9 +414,13 @@
       ],
       "circuit": "",
       "about": "Silicon Valley club for grades 3–12 that holds tryouts four times a year.",
-      "status": "tba",
-      "tryout": null,
-      "note": "Only fall 2026 high school tryouts are posted (August, JCC Los Gatos). The club says it usually holds winter tryouts at the end of October (none posted this year) and spring tryouts in mid-February.",
+      "status": "soon",
+      "tryout": {
+        "teams": "9th–12th grade boys & girls",
+        "when": "Third week of February 2027 (as the high school season ends)",
+        "register": "https://www.southbaysnipers.org/hstryouts"
+      },
+      "note": "The high school page now lists 2027 spring/summer tryouts starting the third week of February, with extra chances for players whose teams are still in the playoffs. Exact dates, times and place to be announced; the sessions still shown on its sign-up form are from last August.",
       "lastSeason": "",
       "website": "https://www.southbaysnipers.org/",
       "contact": {
@@ -424,7 +431,7 @@
         "https://www.southbaysnipers.org/hstryouts",
         "https://www.southbaysnipers.org/faq"
       ],
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "id": "sharkcity",
@@ -456,7 +463,7 @@
         "https://www.sharkcityhoops.com/",
         "https://www.sharkcityhoops.com/tryouts"
       ],
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "id": "bueno",
@@ -483,7 +490,7 @@
       "sources": [
         "https://www.buenobasketball.com/aau-girls-basketball"
       ],
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "id": "underdogs",
@@ -524,7 +531,7 @@
         "https://underdogsbasketball.leagueapps.com/events/5204534-sf-spring-2026-basketball-tryouts",
         "https://underdogsbasketball.leagueapps.com/location/300911"
       ],
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     }
   ]
 }
