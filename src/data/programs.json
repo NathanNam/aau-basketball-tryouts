@@ -232,13 +232,17 @@
       ],
       "circuit": "",
       "about": "Peninsula club, a partner of Underdogs Basketball, with teams from 3rd grade through varsity age.",
-      "status": "soon",
+      "status": "set",
       "tryout": {
-        "teams": "Grades not stated",
-        "when": "Peninsula tryouts Feb 7, 2027 (high school session not confirmed)",
-        "register": "https://underdogsbasketball.leagueapps.com/events/5265621-2027-springsummer-underdogs-peninsula-formerly-norcal-rush-tryouts"
+        "teams": "9th–11th grade boys",
+        "date": "2027-02-28",
+        "time": "9th grade 1:00 PM; 10th–11th grade 2:30 PM",
+        "venue": "SF Elite (Elite Sports Center #2)",
+        "address": "415 E Grand Ave, South San Francisco",
+        "cost": "Free",
+        "register": "https://underdogsbasketball.leagueapps.com/events/5274367-san-francisco-and-peninsula-norcal-rush-high-school-basketball-tryouts--springsummer-2027"
       },
-      "note": "Underdogs Basketball, which merged with NorCal Rush, now lists \"2027 Spring/Summer Peninsula Tryouts (Formerly NorCal Rush)\" on Feb 7, 2027. We could not confirm the grades, times, gym or fee, or whether high school players try out that day, so check the sign-up page. NorCal Rush's own site still shows only its fall 2026 tryouts.",
+      "note": "Now run as Underdogs Peninsula (formerly NorCal Rush). The high school tryout is Feb 28, 2027, shared with Underdogs' San Francisco teams: 15U (9th grade) at 1:00 PM, 16U and 17U at 2:30 PM. Grades 3–8 try out Feb 7 at Crocker Middle School in Hillsborough. NorCal Rush's own site still showed only its fall 2026 tryouts when we checked on Dec 28.",
       "lastSeason": "",
       "website": "https://www.norcalrushbasketball.com/",
       "contact": {
@@ -248,9 +252,11 @@
         "https://www.norcalrushbasketball.com/",
         "https://www.norcalrushbasketball.com/tryouts",
         "https://underdogsbasketball.com/",
-        "https://underdogsbasketball.com/tryouts/"
+        "https://underdogsbasketball.com/tryouts/",
+        "https://underdogsbasketball.leagueapps.com/events/5274367-san-francisco-and-peninsula-norcal-rush-high-school-basketball-tryouts--springsummer-2027",
+        "https://underdogsbasketball.leagueapps.com/events/5265621-2027-springsummer-underdogs-peninsula-formerly-norcal-rush-tryouts"
       ],
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "soldiers",
@@ -535,13 +541,13 @@
       "tryout": {
         "teams": "9th–11th grade boys",
         "date": "2027-02-28",
-        "time": "Time TBD",
-        "venue": "Booker T Washington Gym",
-        "address": "800 Presidio Ave, San Francisco",
+        "time": "9th grade 1:00 PM; 10th–11th grade 2:30 PM",
+        "venue": "SF Elite (Elite Sports Center #2)",
+        "address": "415 E Grand Ave, South San Francisco",
         "cost": "Free",
-        "register": "https://underdogsbasketball.leagueapps.com/events/5204534-sf-spring-2026-basketball-tryouts"
+        "register": "https://underdogsbasketball.leagueapps.com/events/5274367-san-francisco-and-peninsula-norcal-rush-high-school-basketball-tryouts--springsummer-2027"
       },
-      "note": "Spring 2027 tryouts start Feb 7 for younger grades; the high school boys sessions (9th, and 10th–11th) are Feb 28, times to be announced. Registration is open until Feb 10. No high school girls session is listed. The club also lists East Bay spring/summer 2027 tryouts: a general one on Feb 6, 2027 and an East Bay high school tryout on Feb 28, 2027; grades, times and gyms for both are not stated on the club's site. New this week: a Peninsula tryout (formerly NorCal Rush) on Feb 7, 2027, grades not confirmed.",
+      "note": "The San Francisco high school tryout is now listed at SF Elite in South San Francisco, not Booker T Washington Gym, and is shared with the Peninsula teams (formerly NorCal Rush). Its schedule lists boys sessions only. High school girls: the club's East Bay tryout the same day, Feb 28, 2027, at Foothill Gym in Walnut Creek has 9th–11th grade girls at 10:00 AM, 10th grade boys at 11:00 AM and 11th grade boys at noon, also free. Still in your high school season on Feb 28? The club says to contact its coaches about a make-up tryout. Younger grades try out Feb 6 (East Bay) and Feb 7 (San Francisco and Peninsula).",
       "lastSeason": "",
       "website": "https://underdogsbasketball.com/",
       "contact": {
@@ -552,9 +558,11 @@
         "https://underdogsbasketball.com/tryouts/",
         "https://underdogsbasketball.com/contact/",
         "https://underdogsbasketball.leagueapps.com/events/5204534-sf-spring-2026-basketball-tryouts",
-        "https://underdogsbasketball.leagueapps.com/location/300911"
+        "https://underdogsbasketball.leagueapps.com/location/300911",
+        "https://underdogsbasketball.leagueapps.com/events/5274367-san-francisco-and-peninsula-norcal-rush-high-school-basketball-tryouts--springsummer-2027",
+        "https://underdogsbasketball.leagueapps.com/events/5264100-east-bay-high-school-basketball-tryouts--springsummer-2027"
       ],
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     }
   ]
 }
