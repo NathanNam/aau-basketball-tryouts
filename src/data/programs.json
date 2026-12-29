@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "season": "2026–27",
   "programs": [
     {
@@ -34,7 +34,7 @@
         "https://www.sfbasportsperformance.com/sfbaaaubasketballsanfrancisco",
         "https://forms.gle/qYp71CqPhugA89337"
       ],
-      "checked": "2026-12-21"
+      "checked": "2026-12-28"
     },
     {
       "id": "wildcats",
@@ -58,7 +58,7 @@
         "venue": "Oakland High School",
         "address": "1023 MacArthur Blvd, Oakland"
       },
-      "note": "An October 2026 flyer says spring 2027 tryouts will be at Oakland High School; no date yet. The club's sign-up form is still titled Fall/Winter 2026, so check with the club.",
+      "note": "An October 2026 flyer says spring 2027 tryouts will be at Oakland High School, without a date. The club's home page mentions tryouts starting February 23 but gives no year, so it may be left over from last season. The sign-up form is still titled Fall/Winter 2026, so check with the club.",
       "lastSeason": "",
       "website": "https://bayareawildcats.org/",
       "contact": {
@@ -69,7 +69,7 @@
         "https://bayareawildcats.org/",
         "https://bayareawildcats.org/wp-content/uploads/2026/10/Bay-Area-Wildcats-Spring-2027-Tryouts-576x1024.jpg"
       ],
-      "checked": "2026-12-21"
+      "checked": "2026-12-28"
     },
     {
       "id": "topflight",
@@ -104,7 +104,7 @@
         "https://www.topflightelite.com/annual-calendar",
         "https://topflightelite.leagueapps.com/events/5174393-registration-spring-2027-aau-basketball-tryouts-boys--girls"
       ],
-      "checked": "2026-12-21"
+      "checked": "2026-12-28"
     },
     {
       "id": "arsenal",
@@ -132,7 +132,7 @@
         "https://teamarsenalaau.com/tryouts",
         "https://teamarsenalaau.com/highschoolschedules/"
       ],
-      "checked": "2026-12-21"
+      "checked": "2026-12-28"
     },
     {
       "id": "baycity",
@@ -150,12 +150,15 @@
       ],
       "circuit": "Adidas (boys Gold Gauntlet, girls 3SSB)",
       "about": "Long-running San Francisco club: the Bay City Warriors boys high school program and an Adidas 3SSB girls program.",
-      "status": "soon",
+      "status": "set",
       "tryout": {
-        "teams": "9th–12th grade boys (Bay City Warriors) & girls",
-        "when": "Spring 2027 (date coming soon)"
+        "teams": "9th–12th grade: girls Jan 31, boys (Bay City Warriors) Feb 28",
+        "date": "2027-01-31",
+        "time": "Time TBD",
+        "venue": "City College of San Francisco",
+        "register": "https://www.baycitybasketball.com/bay-city-tryouts/"
       },
-      "note": "A new tryouts page lists spring 2027 tryouts for high school boys and girls (grades 9–12) with \"Date coming soon!\". No date, place, fee or sign-up form yet; the page offers an email inquiry to each program's coach.",
+      "note": "Dates are now posted for grades 9–12, all at City College of San Francisco: the girls' main tryout is Jan 31, 2027 and the boys' (Bay City Warriors) is Feb 28, 2027. Follow-ups on Mar 7 are by invitation only. The tryouts page has separate boys and girls sign-up links; times are to be announced and no fee is stated there. The club also lists an East Bay tryout for boys and girls in grades 2–11 on Feb 7, 2027 at Albany High School, time not stated.",
       "lastSeason": "",
       "website": "https://www.baycitybasketball.com/",
       "contact": {
@@ -166,9 +169,10 @@
         "https://www.baycitybasketball.com/contact-us/",
         "https://www.baycitybasketball.com/team-program/bay-city-warriors/",
         "https://www.baycitybasketball.com/team-program/girls-high-school/",
-        "https://www.baycitybasketball.com/bay-city-tryouts/"
+        "https://www.baycitybasketball.com/bay-city-tryouts/",
+        "https://www.baycitybasketball.com/bay-city-albany-programs/"
       ],
-      "checked": "2026-12-21"
+      "checked": "2026-12-28"
     },
     {
       "id": "lakeshow",
@@ -185,9 +189,17 @@
       ],
       "circuit": "",
       "about": "Oakland and Danville club with a high school boys program (girls high school teams are listed as coming soon).",
-      "status": "tba",
-      "tryout": null,
-      "note": "Spring 2027 tryouts are posted for younger players only: Oakland boys 3rd–8th grade (Jan 12 and 14) and Oakland girls 4th–8th grade (Jan 25 and 27), both at Open Gym Premier, and Danville boys 3rd–8th grade (Jan 11 and 13, Alamo). Nothing yet for high school.",
+      "status": "set",
+      "tryout": {
+        "teams": "9th–12th grade boys (15U–17U)",
+        "date": "2027-03-03",
+        "time": "9th–10th grade 5:00–6:30 PM; 11th–12th grade 6:30–8:00 PM",
+        "venue": "Open Gym Premier",
+        "address": "31 4th St, Oakland",
+        "cost": "$25",
+        "register": "https://themvp.ai/register/lakeshow-3ssb/high-school-spring-2027-tryouts"
+      },
+      "note": "High school boys tryouts are now posted: the main tryout is Wednesday, Mar 3, 2027, with a \"playoff eval\" on Wednesday, Mar 10 at the same times and gym. No high school girls tryout is listed. Younger players try out in January: Oakland boys 3rd–8th grade (Jan 12 and 14), Oakland girls 4th–8th grade (Jan 25 and 27) and Danville boys 3rd–8th grade (Jan 11 and 13, Alamo).",
       "lastSeason": "The club held Oakland high school boys tryouts for spring 2026.",
       "website": "https://www.lakeshowhoops.com/",
       "contact": {
@@ -199,11 +211,12 @@
         "https://www.lakeshowhoops.com/faqs",
         "https://www.lakeshowhoops.com/2026-spring-tryouts",
         "https://www.lakeshowhoops.com/girls",
+        "https://themvp.ai/register/lakeshow-3ssb/high-school-spring-2027-tryouts",
         "https://themvp.ai/register/lakeshow-3ssb/oakland-boys-winter-spring-2027-tryouts",
         "https://themvp.ai/register/lakeshow-3ssb/danville-spring-2027-tryouts",
         "https://themvp.ai/register/lakeshow-3ssb/oakland-girls-spring-2027-tryouts"
       ],
-      "checked": "2026-12-21"
+      "checked": "2026-12-28"
     },
     {
       "id": "norcalrush",
@@ -219,9 +232,13 @@
       ],
       "circuit": "",
       "about": "Peninsula club, a partner of Underdogs Basketball, with teams from 3rd grade through varsity age.",
-      "status": "tba",
-      "tryout": null,
-      "note": "Only fall 2026 tryouts were posted (August, Notre Dame de Namur University, Belmont).",
+      "status": "soon",
+      "tryout": {
+        "teams": "Grades not stated",
+        "when": "Peninsula tryouts Feb 7, 2027 (high school session not confirmed)",
+        "register": "https://underdogsbasketball.leagueapps.com/events/5265621-2027-springsummer-underdogs-peninsula-formerly-norcal-rush-tryouts"
+      },
+      "note": "Underdogs Basketball, which merged with NorCal Rush, now lists \"2027 Spring/Summer Peninsula Tryouts (Formerly NorCal Rush)\" on Feb 7, 2027. We could not confirm the grades, times, gym or fee, or whether high school players try out that day, so check the sign-up page. NorCal Rush's own site still shows only its fall 2026 tryouts.",
       "lastSeason": "",
       "website": "https://www.norcalrushbasketball.com/",
       "contact": {
@@ -229,9 +246,11 @@
       },
       "sources": [
         "https://www.norcalrushbasketball.com/",
-        "https://www.norcalrushbasketball.com/tryouts"
+        "https://www.norcalrushbasketball.com/tryouts",
+        "https://underdogsbasketball.com/",
+        "https://underdogsbasketball.com/tryouts/"
       ],
-      "checked": "2026-12-21"
+      "checked": "2026-12-28"
     },
     {
       "id": "soldiers",
@@ -258,7 +277,7 @@
         "https://www.soldierbasketball.com/",
         "https://www.soldierbasketball.com/contact"
       ],
-      "checked": "2026-12-21"
+      "checked": "2026-12-28"
     },
     {
       "id": "sfchampions",
@@ -287,7 +306,7 @@
         "https://www.sfchampions.org/spring-summer-2026-tryouts",
         "https://www.sfchampions.org/fall-2026-tryouts"
       ],
-      "checked": "2026-12-21"
+      "checked": "2026-12-28"
     },
     {
       "id": "peninsulagold",
@@ -318,7 +337,7 @@
         "https://www.team12sports.com/",
         "https://www.team12sports.com/gold-basketball"
       ],
-      "checked": "2026-12-21"
+      "checked": "2026-12-28"
     },
     {
       "id": "evolution",
@@ -341,7 +360,7 @@
       "sources": [
         "https://evolutionbasketballclub.com/"
       ],
-      "checked": "2026-12-21"
+      "checked": "2026-12-28"
     },
     {
       "id": "proven",
@@ -368,7 +387,7 @@
         "https://www.justhoopinc.com/teams/",
         "https://www.justhoopinc.com/teams/proven/"
       ],
-      "checked": "2026-12-21"
+      "checked": "2026-12-28"
     },
     {
       "id": "hoopelite",
@@ -400,7 +419,7 @@
         "https://www.hoopelitebasketball.com/aau",
         "https://www.hoopelitebasketball.com/spring-season"
       ],
-      "checked": "2026-12-21"
+      "checked": "2026-12-28"
     },
     {
       "id": "snipers",
@@ -435,7 +454,7 @@
         "https://www.southbaysnipers.org/hstryouts",
         "https://www.southbaysnipers.org/faq"
       ],
-      "checked": "2026-12-21"
+      "checked": "2026-12-28"
     },
     {
       "id": "sharkcity",
@@ -467,7 +486,7 @@
         "https://www.sharkcityhoops.com/",
         "https://www.sharkcityhoops.com/tryouts"
       ],
-      "checked": "2026-12-21"
+      "checked": "2026-12-28"
     },
     {
       "id": "bueno",
@@ -494,7 +513,7 @@
       "sources": [
         "https://www.buenobasketball.com/aau-girls-basketball"
       ],
-      "checked": "2026-12-21"
+      "checked": "2026-12-28"
     },
     {
       "id": "underdogs",
@@ -522,7 +541,7 @@
         "cost": "Free",
         "register": "https://underdogsbasketball.leagueapps.com/events/5204534-sf-spring-2026-basketball-tryouts"
       },
-      "note": "Spring 2027 tryouts start Feb 7 for younger grades; the high school boys sessions (9th, and 10th–11th) are Feb 28, times to be announced. Registration is open until Feb 10. No high school girls session is listed. The club also lists East Bay spring/summer 2027 tryouts: a general one on Feb 6, 2027 and, new this week, an East Bay high school tryout on Feb 28, 2027; grades, times and gyms for both are not stated on the club's site.",
+      "note": "Spring 2027 tryouts start Feb 7 for younger grades; the high school boys sessions (9th, and 10th–11th) are Feb 28, times to be announced. Registration is open until Feb 10. No high school girls session is listed. The club also lists East Bay spring/summer 2027 tryouts: a general one on Feb 6, 2027 and an East Bay high school tryout on Feb 28, 2027; grades, times and gyms for both are not stated on the club's site. New this week: a Peninsula tryout (formerly NorCal Rush) on Feb 7, 2027, grades not confirmed.",
       "lastSeason": "",
       "website": "https://underdogsbasketball.com/",
       "contact": {
@@ -535,7 +554,7 @@
         "https://underdogsbasketball.leagueapps.com/events/5204534-sf-spring-2026-basketball-tryouts",
         "https://underdogsbasketball.leagueapps.com/location/300911"
       ],
-      "checked": "2026-12-21"
+      "checked": "2026-12-28"
     }
   ]
 }
