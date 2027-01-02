@@ -1,8 +1,8 @@
 # Bay Area AAU Tryouts
 
-High school (14U–17U) AAU and club basketball tryouts around the San Francisco Bay Area, in one place, drawn like a sports-manga page. Every listing is checked by hand against the program's own site, flyer or sign-up form.
+**[🌐 Visit Bay Area AAU Tryouts](https://aau-basketball-tryouts.vercel.app/)**
 
-**Live:** https://aau-basketball-tryouts.vercel.app
+High school (14U–17U) AAU and club basketball tryouts around the San Francisco Bay Area, in one place, drawn like a sports-manga page. Every listing is checked by hand against the program's own site, flyer or sign-up form.
 
 ![Bay Area AAU Tryouts](docs/screenshot.png)
 
